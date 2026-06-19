@@ -1,0 +1,18 @@
+from adk.tools import BaseTool
+
+class {{ToolName}}Tool(BaseTool):
+    name = "{{tool_name_snake}}"
+    description = "TODO: describe what this tool does"
+
+    def get_schema(self):
+        return {
+            "type": "object",
+            "properties": {
+                # TODO: define arguments
+            },
+            "required": []
+        }
+
+    def execute(self, **kwargs):
+        # TODO: Implement logic.
+        raise NotImplementedError("This tool has not been implemented yet.")
